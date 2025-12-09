@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "bpmn-js": "^18.9.1",
+    "bpmn-js-token-simulation": "^0.38.2"
+  }
+}
